@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Repositórios | Márcio Calisto</title>
+<meta name="description" content="Produtos, conceitos e estudos de Márcio Calisto, com o que está no ar e o que tem código aberto.">
+<meta name="theme-color" content="#05070b">
+<link rel="canonical" href="https://mc-digital-structure.vercel.app/repositorios/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://mc-digital-structure.vercel.app/repositorios/">
+<meta property="og:title" content="Repositórios | Márcio Calisto">
+<meta property="og:description" content="Produtos, conceitos e estudos de Márcio Calisto, com o que está no ar e o que tem código aberto.">
+<meta property="og:image" content="https://mc-digital-structure.vercel.app/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/src/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body data-pagina="repos">
+<canvas id="cena" aria-hidden="true"></canvas>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+  <a class="marca" href="/" aria-label="Márcio Calisto, início"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 21V4l7 9 7-9v17M37 4H27l-4 4v8l4 4h10" /></svg><span>Márcio Calisto</span></a>
+  <nav aria-label="Principal">
+    <a href="/#trabalhos">Trabalhos</a>
+    <a href="/repositorios/" aria-current="page">Repositórios</a>
+    <a class="so-largo" href="/#sobre">Sobre</a>
+    <a class="botao botao-mini" href="#contato">Contato</a>
+  </nav>
+</header>
+<main id="conteudo">
+<section class="repos">
+  <header class="titulo"><h1>Repositórios, <em>sem filtro de vitrine.</em></h1><p>Produtos, conceitos e os estudos do caminho. O que é privado aparece sem link para o código.</p></header>
+  <div class="filtros">
+    <div role="group" aria-label="Filtrar por grupo" data-filtros></div>
+    <input type="search" placeholder="Buscar por nome ou tecnologia" aria-label="Buscar projeto" data-busca>
+  </div>
+  <p class="contagem" aria-live="polite" data-contagem></p>
+  <ul class="grade" data-grade></ul>
+  <noscript><p>A lista completa está em <a href="https://github.com/MarcioCalisto">github.com/MarcioCalisto</a>.</p></noscript>
+</section>
+<section class="contato" id="contato">
+  <h2>Me conta onde <em>a rotina trava.</em></h2>
+  <p>Uma conversa curta basta para saber se o caminho é um site, um sistema ou só um ajuste no que já existe.</p>
+  <div class="acoes" data-contatos>
+    <a class="botao" href="https://ig.me/m/marciocalisto__" target="_blank" rel="noopener">Chamar no Instagram</a>
+    <a class="botao botao-linha" href="https://github.com/MarcioCalisto" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+<footer>
+  <span>Márcio Calisto, Fortaleza, CE</span>
+  <span>Este site não coleta dados.</span>
+</footer>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

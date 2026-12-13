@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR" data-wa="5585000000000" data-clinica="Farol Odontologia">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Farol Odontologia | Dentista no bairro Fátima, Fortaleza</title>
+  <meta name="description" content="Dentista no bairro Fátima, em Fortaleza. Escolha um dia e um horário e marque a consulta pelo WhatsApp. Avaliação, limpeza, restaurações e mais." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#f2f5f9" />
+  <link rel="icon" href="/demos/odontologia/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://exemplo.invalid/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Farol Odontologia | Dentista no bairro Fátima, Fortaleza" />
+  <meta property="og:description" content="Escolha um dia e um horário e marque pelo WhatsApp." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Farol Odontologia",
+    "telephone": "(85) 0000-0000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenida Exemplo, 000",
+      "addressLocality": "Fortaleza",
+      "addressRegion": "CE",
+      "addressCountry": "BR"
+    },
+    "areaServed": "Fortaleza, CE"
+  }
+  </script>
+  <script type="module" crossorigin src="/demos/odontologia/assets/main-BZ9EzXeb.js"></script>
+  <link rel="stylesheet" crossorigin href="/demos/odontologia/assets/main-DErjt3mz.css">
+</head>
+<body>
+  <p class="faixa-demo">
+    DEMONSTRAÇÃO: site de exemplo, com nome, endereço, horários e textos fictícios.
+  </p>
+
+  <header class="sticky top-3 z-30 px-3">
+    <div class="vidro mx-auto flex max-w-6xl items-center justify-between rounded-2xl py-2 pr-2 pl-5">
+      <a href="#topo" class="flex items-center gap-2.5 text-lg font-bold tracking-tight"><span class="lampada" aria-hidden="true"></span>Farol <span class="font-normal text-apoio">Odontologia</span></a>
+      <nav class="hidden items-center gap-7 text-sm font-medium md:flex" aria-label="Principal">
+        <a class="hover:text-azul" href="#tratamentos">Tratamentos</a><a class="hover:text-azul" href="#primeira-consulta">Primeira consulta</a><a class="hover:text-azul" href="#duvidas">Dúvidas</a><a class="hover:text-azul" href="#local">Como chegar</a>
+        <a data-wa-link class="botao-escuro">Falar no WhatsApp</a>
+      </nav>
+      <button id="menu-btn" class="botao-claro md:hidden" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+    <nav id="menu" class="vidro mx-auto mt-2 hidden max-w-6xl rounded-2xl px-5 py-2 md:hidden" aria-label="Menu móvel">
+      <a class="block py-3 font-medium" href="#tratamentos">Tratamentos</a><a class="block py-3 font-medium" href="#primeira-consulta">Primeira consulta</a><a class="block py-3 font-medium" href="#duvidas">Dúvidas</a><a class="block py-3 font-medium" href="#local">Como chegar</a>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <section class="hero relative -mt-16 overflow-hidden">
+      <div class="grade" aria-hidden="true"></div>
+      <canvas id="arcada" aria-hidden="true"></canvas>
+      <div class="relative mx-auto flex min-h-[46rem] max-w-6xl flex-col justify-end px-5 pt-28 pb-12 md:min-h-dvh md:pb-20">
+        <h1 class="titulo">
+          <span class="linha">Sua consulta</span>
+          <span class="linha">marcada em</span>
+          <span class="linha text-azul">uma conversa.</span>
+        </h1>
+        <div class="mt-8 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <p class="max-w-md text-lg text-apoio">Escolha o dia e o horário, deixe nome e telefone e siga para o WhatsApp. A equipe confirma e envia o endereço.</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#agenda" class="botao-azul">Escolher um horário</a>
+            <a data-wa-link class="botao-claro">Falar direto</a>
+          </div>
+        </div>
+        <p class="mt-8 border-t border-tinta/10 pt-4 text-sm text-apoio">Segunda a sexta, 8h às 18h · Avenida Exemplo, 000, Fátima, Fortaleza</p>
+      </div>
+    </section>
+
+    <section id="agenda" class="px-3 py-6 md:py-12">
+      <form id="form-agenda" class="agenda mx-auto max-w-6xl" novalidate>
+        <div class="md:col-span-2">
+          <h2 class="subtitulo">Escolha um horário</h2>
+          <p class="mt-2 text-sm text-white/60">Horários de exemplo. A equipe confirma a disponibilidade real.</p>
+        </div>
+        <div>
+          <p class="rotulo" id="rotulo-dia">Dia</p>
+          <div id="dias" class="mt-3 grid grid-cols-5 gap-2" role="group" aria-labelledby="rotulo-dia"></div>
+          <p class="rotulo mt-7" id="rotulo-hora">Horário</p>
+          <div id="horas" class="mt-3 grid grid-cols-4 gap-2" role="group" aria-labelledby="rotulo-hora"></div>
+          <p id="escolha" class="mt-5 rounded-xl border border-white/10 px-4 py-3 text-sm font-medium" tabindex="-1" aria-live="polite"></p>
+        </div>
+        <div class="rounded-2xl bg-white p-6 text-tinta">
+          <label for="nome" class="block text-sm font-medium">Nome</label>
+          <input id="nome" name="nome" required autocomplete="given-name" class="campo" />
+          <label for="telefone" class="mt-4 block text-sm font-medium">Telefone com DDD</label>
+          <input id="telefone" name="telefone" type="tel" required inputmode="tel" autocomplete="tel" class="campo" />
+          <label class="mt-5 flex items-start gap-3 text-sm">
+            <input type="checkbox" required class="mt-0.5 h-4 w-4 accent-azul" />
+            <span>Li e aceito a <a class="underline" href="/demos/odontologia/privacidade/">política de privacidade</a>.</span>
+          </label>
+          <button type="submit" class="botao-azul mt-5 w-full">Marcar pelo WhatsApp</button>
+          <p class="mt-3 text-xs text-apoio">Não escreva informações de saúde aqui. Os dados não ficam salvos no site.</p>
+        </div>
+      </form>
+    </section>
+
+    <section id="tratamentos" class="mx-auto max-w-6xl px-5 py-20">
+      <h2 class="subtitulo">Tratamentos</h2>
+      <p class="mt-3 text-apoio">Lista de exemplo. O dentista indica o que faz sentido para você na avaliação.</p>
+      <ul class="mt-10">
+        <li class="trat">
+          <h3>Avaliação</h3>
+          <p>Exame clínico e plano de tratamento explicado, com as opções e a ordem do que fazer.</p>
+          <a data-wa-link data-assunto="a consulta de avaliação" class="pedir">Perguntar</a>
+        </li>
+        <li class="trat">
+          <h3>Limpeza</h3>
+          <p>Remoção de placa e tártaro, com orientação de higiene para o dia a dia.</p>
+          <a data-wa-link data-assunto="limpeza" class="pedir">Perguntar</a>
+        </li>
+        <li class="trat">
+          <h3>Restaurações</h3>
+          <p>Tratamento de cáries, com anestesia quando indicada.</p>
+          <a data-wa-link data-assunto="restauração" class="pedir">Perguntar</a>
+        </li>
+        <li class="trat">
+          <h3>Clareamento</h3>
+          <p>Indicado após avaliação. O dentista explica o método e os cuidados.</p>
+          <a data-wa-link data-assunto="clareamento" class="pedir">Perguntar</a>
+        </li>
+        <li class="trat">
+          <h3>Aparelho</h3>
+          <p>Avaliação, planejamento e manutenção periódica.</p>
+          <a data-wa-link data-assunto="aparelho ortodôntico" class="pedir">Perguntar</a>
+        </li>
+        <li class="trat">
+          <h3>Urgência</h3>
+          <p>Dor, dente quebrado ou inchaço: chame no WhatsApp e diga que é urgência, para ver o encaixe no dia.</p>
+          <a data-wa-link data-assunto="uma urgência odontológica" class="pedir">Chamar</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="primeira-consulta" class="mx-auto max-w-6xl px-5 py-20">
+      <h2 class="subtitulo">Como é a primeira consulta</h2>
+      <div class="relative mt-12">
+        <span class="trilho" aria-hidden="true"><span id="progresso"></span></span>
+        <ol class="space-y-14">
+          <li class="passo"><span class="marco" aria-hidden="true">1</span><h3>Antes</h3><p>Você marca pelo WhatsApp e recebe o endereço, o horário confirmado e o que levar.</p></li>
+          <li class="passo"><span class="marco" aria-hidden="true">2</span><h3>Na consulta</h3><p>O dentista examina, ouve o que você sente e explica as opções antes de qualquer procedimento.</p></li>
+          <li class="passo"><span class="marco" aria-hidden="true">3</span><h3>Depois</h3><p>Você sai com o plano, a ordem do tratamento e os próximos horários combinados.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="duvidas" class="mx-auto max-w-3xl px-5 py-20">
+      <h2 class="subtitulo">Dúvidas frequentes</h2>
+      <p class="mt-3 text-sm text-apoio">Respostas de exemplo: a clínica define as próprias.</p>
+      <div class="mt-8 space-y-2">
+        <details class="duvida">
+          <summary>Atendem convênio?<span class="mais" aria-hidden="true">+</span></summary>
+          <p>Exemplo: informe aqui quais convênios a clínica aceita, ou que o atendimento é particular.</p>
+        </details>
+        <details class="duvida">
+          <summary>Quais formas de pagamento?<span class="mais" aria-hidden="true">+</span></summary>
+          <p>Exemplo: Pix, cartão de débito e crédito, com parcelamento a combinar.</p>
+        </details>
+        <details class="duvida">
+          <summary>Posso levar meu filho?<span class="mais" aria-hidden="true">+</span></summary>
+          <p>Exemplo: diga a faixa de idade atendida e se há dentista para crianças.</p>
+        </details>
+        <details class="duvida">
+          <summary>Como remarco?<span class="mais" aria-hidden="true">+</span></summary>
+          <p>Basta responder à mensagem de confirmação no WhatsApp com antecedência.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="local" class="px-3 pb-6">
+      <div class="farol mx-auto max-w-6xl">
+        <span class="luz" aria-hidden="true"></span>
+        <div class="relative">
+          <h2 class="subtitulo">Como chegar</h2>
+          <address class="mt-6 text-2xl font-semibold not-italic md:text-4xl">Avenida Exemplo, 000, Fátima<br />Fortaleza, CE</address>
+          <p class="mt-5 text-white/70">Segunda a sexta, 8h às 18h<br />WhatsApp e telefone: (85) 0000-0000</p>
+          <p class="mt-3 text-sm text-white/50">Responsável técnico: Dr(a). Nome Exemplo, CRO-CE 00000</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Fátima Fortaleza CE" target="_blank" rel="noopener" class="botao-azul mt-8">Abrir no Google Maps</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="px-5 pt-4 pb-28 text-center text-sm text-apoio md:pb-8">
+    <p>Farol Odontologia · Avenida Exemplo, 000, Fátima, Fortaleza-CE · Dr(a). Nome Exemplo, CRO-CE 00000 · <a class="underline" href="/demos/odontologia/privacidade/">Privacidade</a></p>
+    <p class="mt-1">DEMONSTRAÇÃO com dados fictícios.</p>
+  </footer>
+
+  <div class="vidro fixed inset-x-3 bottom-3 z-40 rounded-2xl p-2 md:hidden">
+    <a data-wa-link class="botao-azul w-full">Marcar pelo WhatsApp</a>
+  </div>
+</body>
+</html>
