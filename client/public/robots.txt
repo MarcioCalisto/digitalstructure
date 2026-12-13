@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://[EDITAR:seu-dominio.com]/sitemap.xml
-
